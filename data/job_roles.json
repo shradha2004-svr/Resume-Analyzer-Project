@@ -1,0 +1,22 @@
+{
+  "Data Analyst": {
+    "required_skills": ["python", "sql", "excel", "pandas", "numpy", "power bi", "tableau", "statistics", "data visualization", "machine learning"],
+    "preferred_skills": ["streamlit", "matplotlib", "seaborn", "scikit-learn", "etl", "dashboard", "reporting"]
+  },
+  "Python Developer": {
+    "required_skills": ["python", "oops", "api", "flask", "fastapi", "django", "sql", "git", "debugging", "data structures"],
+    "preferred_skills": ["streamlit", "opencv", "pandas", "numpy", "testing", "docker"]
+  },
+  "Machine Learning Intern": {
+    "required_skills": ["python", "numpy", "pandas", "scikit-learn", "machine learning", "statistics", "data preprocessing", "matplotlib"],
+    "preferred_skills": ["tensorflow", "keras", "opencv", "nlp", "deep learning", "streamlit"]
+  },
+  "Frontend Developer": {
+    "required_skills": ["html", "css", "javascript", "react", "responsive design", "git"],
+    "preferred_skills": ["typescript", "bootstrap", "figma", "redux", "api"]
+  },
+  "Cybersecurity Analyst": {
+    "required_skills": ["network security", "python", "linux", "wireshark", "siem", "incident response", "risk assessment"],
+    "preferred_skills": ["splunk", "forensics", "owasp", "threat intelligence", "firewall"]
+  }
+}
